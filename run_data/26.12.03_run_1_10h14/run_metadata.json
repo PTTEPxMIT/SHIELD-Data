@@ -1,0 +1,73 @@
+{
+  "version": "1.4",
+  "run_info": {
+    "date": "2026-12-03",
+    "start_time": "2026-12-03 10:14:56",
+    "run_type": "permeation_exp",
+    "furnace_setpoint": 300,
+    "recording_interval_seconds": 1,
+    "backup_interval_seconds": 1000,
+    "sample_id": "CS-Al2O3-50-Cr2O3-20-Cr-30-1",
+    "sample_substrate": "carbon steel",
+    "sample_coating": "50nm alumina + 20nm chromia + 30nm chromium",
+    "sample_coating_layers": [
+      {
+        "material": "alumina",
+        "thickness_nm": 50
+      },
+      {
+        "material": "chromia",
+        "thickness_nm": 20
+      },
+      {
+        "material": "chromium",
+        "thickness_nm": 30
+      }
+    ],
+    "sample_thickness": 0.00136,
+    "data_filename": "shield_data.csv",
+    "v1_closed_check_time": "2026-12-03 10:15:35.494",
+    "v2_close_time": "2026-12-03 10:15:35.650",
+    "v3_close_time": "2026-12-03 10:15:35.816",
+    "v4_close_time": "2026-12-03 10:15:35.974",
+    "v5_close_time": "2026-12-03 10:15:36.145",
+    "vg_close_time": "2026-12-03 10:15:36.368",
+    "h2_bottle_open_time": "2026-12-03 10:15:36.570",
+    "pressure_setpoint_time": "2026-12-03 10:15:36.760",
+    "v2_open_time": "2026-12-03 10:15:37.680",
+    "end_time": "2026-12-03 14:53:53"
+  },
+  "gauges": [
+    {
+      "name": "WGM701",
+      "type": "WGM701_Gauge",
+      "ain_channel": 10,
+      "gauge_location": "downstream"
+    },
+    {
+      "name": "CVM211",
+      "type": "CVM211_Gauge",
+      "ain_channel": 8,
+      "gauge_location": "upstream"
+    },
+    {
+      "name": "Baratron626D_1KT",
+      "type": "Baratron626D_Gauge",
+      "ain_channel": 6,
+      "gauge_location": "upstream",
+      "full_scale_torr": 1000.0
+    },
+    {
+      "name": "Baratron626D_1T",
+      "type": "Baratron626D_Gauge",
+      "ain_channel": 4,
+      "gauge_location": "downstream",
+      "full_scale_torr": 1.0
+    }
+  ],
+  "thermocouples": [
+    {
+      "name": "furnace_thermocouple"
+    }
+  ]
+}
