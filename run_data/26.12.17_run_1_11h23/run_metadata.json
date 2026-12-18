@@ -1,0 +1,60 @@
+{
+  "version": "1.4",
+  "run_info": {
+    "date": "2026-12-17",
+    "start_time": "2026-12-17 11:23:11",
+    "run_type": "permeation_exp",
+    "furnace_setpoint": 350,
+    "recording_interval_seconds": 1,
+    "backup_interval_seconds": 1000,
+    "sample_id": "316L-EW-2",
+    "sample_substrate": "316L steel",
+    "sample_coating": "none",
+    "sample_coating_layers": [],
+    "sample_thickness": 0.0005,
+    "data_filename": "shield_data.csv",
+    "v1_closed_check_time": "2026-12-17 11:23:34.828",
+    "v2_close_time": "2026-12-17 11:23:35.041",
+    "v3_close_time": "2026-12-17 11:23:35.247",
+    "v4_close_time": "2026-12-17 11:23:35.483",
+    "v5_close_time": "2026-12-17 11:23:35.924",
+    "vg_close_time": "2026-12-17 11:23:36.124",
+    "h2_bottle_open_time": "2026-12-17 11:23:36.388",
+    "pressure_setpoint_time": "2026-12-17 11:23:36.776",
+    "v2_open_time": "2026-12-17 11:23:38.137",
+    "end_time": "2026-12-18 10:17:41"
+  },
+  "gauges": [
+    {
+      "name": "WGM701",
+      "type": "WGM701_Gauge",
+      "ain_channel": 10,
+      "gauge_location": "downstream"
+    },
+    {
+      "name": "CVM211",
+      "type": "CVM211_Gauge",
+      "ain_channel": 8,
+      "gauge_location": "upstream"
+    },
+    {
+      "name": "Baratron626D_1KT",
+      "type": "Baratron626D_Gauge",
+      "ain_channel": 6,
+      "gauge_location": "upstream",
+      "full_scale_torr": 1000.0
+    },
+    {
+      "name": "Baratron626D_1T",
+      "type": "Baratron626D_Gauge",
+      "ain_channel": 4,
+      "gauge_location": "downstream",
+      "full_scale_torr": 1.0
+    }
+  ],
+  "thermocouples": [
+    {
+      "name": "furnace_thermocouple"
+    }
+  ]
+}
